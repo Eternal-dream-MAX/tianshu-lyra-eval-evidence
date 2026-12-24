@@ -1,0 +1,17 @@
+{
+  "trial": "constraints-scheduling__73kSr4o",
+  "model": "deepseek-flash",
+  "model_version": "DeepSeek-V4.1-Flash-1214",
+  "requests": 6,
+  "side_path_requests": 2,
+  "aborted_requests": 0,
+  "input_tokens": 110713,
+  "cached_input_tokens": 103168,
+  "cache_creation_tokens": 0,
+  "output_tokens": 5926,
+  "cache_hit_rate": 0.9319,
+  "models": [
+    "deepseek-flash"
+  ],
+  "source": "cache-log.jsonl (deduplicated last attempt per requestId/attemptId)"
+}

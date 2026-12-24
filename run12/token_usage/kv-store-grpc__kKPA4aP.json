@@ -1,0 +1,17 @@
+{
+  "trial": "kv-store-grpc__kKPA4aP",
+  "model": "deepseek-flash",
+  "model_version": "DeepSeek-V4.1-Flash-1214",
+  "requests": 19,
+  "side_path_requests": 3,
+  "aborted_requests": 0,
+  "input_tokens": 334058,
+  "cached_input_tokens": 320256,
+  "cache_creation_tokens": 0,
+  "output_tokens": 10566,
+  "cache_hit_rate": 0.9587,
+  "models": [
+    "deepseek-flash"
+  ],
+  "source": "cache-log.jsonl (deduplicated last attempt per requestId/attemptId)"
+}

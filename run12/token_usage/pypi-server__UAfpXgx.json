@@ -1,0 +1,17 @@
+{
+  "trial": "pypi-server__UAfpXgx",
+  "model": "deepseek-flash",
+  "model_version": "DeepSeek-V4.1-Flash-1214",
+  "requests": 14,
+  "side_path_requests": 3,
+  "aborted_requests": 0,
+  "input_tokens": 279550,
+  "cached_input_tokens": 267520,
+  "cache_creation_tokens": 0,
+  "output_tokens": 11035,
+  "cache_hit_rate": 0.957,
+  "models": [
+    "deepseek-flash"
+  ],
+  "source": "cache-log.jsonl (deduplicated last attempt per requestId/attemptId)"
+}

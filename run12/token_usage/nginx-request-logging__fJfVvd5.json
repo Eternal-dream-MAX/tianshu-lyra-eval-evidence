@@ -1,0 +1,17 @@
+{
+  "trial": "nginx-request-logging__fJfVvd5",
+  "model": "deepseek-flash",
+  "model_version": "DeepSeek-V4.1-Flash-1214",
+  "requests": 18,
+  "side_path_requests": 3,
+  "aborted_requests": 0,
+  "input_tokens": 384448,
+  "cached_input_tokens": 368128,
+  "cache_creation_tokens": 0,
+  "output_tokens": 12004,
+  "cache_hit_rate": 0.9575,
+  "models": [
+    "deepseek-flash"
+  ],
+  "source": "cache-log.jsonl (deduplicated last attempt per requestId/attemptId)"
+}

@@ -1,0 +1,17 @@
+{
+  "trial": "chess-best-move__7PbyV99",
+  "model": "deepseek-flash",
+  "model_version": "DeepSeek-V4.1-Flash-1214",
+  "requests": 19,
+  "side_path_requests": 3,
+  "aborted_requests": 0,
+  "input_tokens": 686034,
+  "cached_input_tokens": 652288,
+  "cache_creation_tokens": 0,
+  "output_tokens": 35923,
+  "cache_hit_rate": 0.9508,
+  "models": [
+    "deepseek-flash"
+  ],
+  "source": "cache-log.jsonl (deduplicated last attempt per requestId/attemptId)"
+}

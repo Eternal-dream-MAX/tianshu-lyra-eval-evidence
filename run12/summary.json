@@ -1,0 +1,81 @@
+{
+  "harness": {
+    "name": "Tianshu-Lyra",
+    "version": "1.0.0-eval-tianqin"
+  },
+  "model": {
+    "name": "DeepSeek-V4.1-Flash-1214",
+    "runta_alias": "deepseek-flash",
+    "reasoning_effort": "max",
+    "max_output_tokens": 131072
+  },
+  "dataset": {
+    "name": "frontier-harness-eval/frontier-harness-eval-lite",
+    "version": "v1.0.0",
+    "tasks": 25
+  },
+  "protocol": {
+    "attempts_per_task": 4,
+    "total_trials": 100,
+    "concurrency": 4,
+    "completed_trials": 100,
+    "trial_errors": 3
+  },
+  "result": {
+    "reward_passed": 99,
+    "reward_failed": 1,
+    "pass_rate": 0.99,
+    "mean_reward": 0.99,
+    "trial_errors": 3
+  },
+  "timing": {
+    "started_at": "2026-12-24T10:43:26.493634+00:00",
+    "finished_at": "2026-12-24T15:02:10.233524+00:00",
+    "elapsed_hours": 4.31
+  },
+  "error_summary": [
+    {
+      "task": "model-extraction-relu-logits",
+      "trial": "model-extraction-relu-logits__5W3RLSd",
+      "error_type": "AgentTimeoutError",
+      "reward": 1.0
+    },
+    {
+      "task": "model-extraction-relu-logits",
+      "trial": "model-extraction-relu-logits__fs5B8Ki",
+      "error_type": "AgentTimeoutError",
+      "reward": 1.0
+    },
+    {
+      "task": "tune-mjcf",
+      "trial": "tune-mjcf__ii8qTJ5",
+      "error_type": "AgentTimeoutError",
+      "reward": 1.0
+    }
+  ],
+  "tool_actions": {
+    "available_trials": 99,
+    "missing_trials": [
+      "model-extraction-relu-logits__5W3RLSd"
+    ],
+    "note": "Each available tool_actions/<trial>.jsonl preserves all tool_use actions and tool_result outputs in order, and token_usage/<trial>.json has per-trial token counts. Prompts/system messages/model thinking/private details are removed. One AgentTimeoutError trial had no agent logs collected by Runta."
+  },
+  "public_dashboard": "https://8082-439177d2-496a-495c-b257-37bf1bff8971.runta.dev/jobs/85612223-af72-47b3-90cd-78f268046e1d",
+  "submission_issue": "https://github.com/frontier-harness-eval/arena/issues/112",
+  "notes": [
+    "Public result data only. Prompts, system messages, model thinking, raw session state, credentials and internal paths are excluded.",
+    "Tool actions and outputs are included per trial where Runta collected them (99/100)."
+  ],
+  "tokens": {
+    "trials_with_tokens": 99,
+    "missing_trials": [
+      "model-extraction-relu-logits__5W3RLSd"
+    ],
+    "input_tokens": 111035158,
+    "cached_input_tokens": 108609780,
+    "cache_creation_tokens": 0,
+    "output_tokens": 3010788,
+    "requests": 2544,
+    "note": "Per-trial token counts are in token_usage/<trial>.json and directly in each public agent_output.zip as token_usage.json. One AgentTimeoutError trial had no agent logs collected by Runta, so tokens are unavailable for it."
+  }
+}

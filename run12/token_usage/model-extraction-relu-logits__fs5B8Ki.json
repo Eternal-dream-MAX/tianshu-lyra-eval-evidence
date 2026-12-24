@@ -1,0 +1,17 @@
+{
+  "trial": "model-extraction-relu-logits__fs5B8Ki",
+  "model": "deepseek-flash",
+  "model_version": "DeepSeek-V4.1-Flash-1214",
+  "requests": 37,
+  "side_path_requests": 0,
+  "aborted_requests": 0,
+  "input_tokens": 3428300,
+  "cached_input_tokens": 3395584,
+  "cache_creation_tokens": 0,
+  "output_tokens": 121771,
+  "cache_hit_rate": 0.9905,
+  "models": [
+    "deepseek-flash"
+  ],
+  "source": "cache-log.jsonl (deduplicated last attempt per requestId/attemptId)"
+}

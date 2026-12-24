@@ -1,0 +1,17 @@
+{
+  "trial": "pytorch-model-cli__xAfQJYr",
+  "model": "deepseek-flash",
+  "model_version": "DeepSeek-V4.1-Flash-1214",
+  "requests": 24,
+  "side_path_requests": 3,
+  "aborted_requests": 0,
+  "input_tokens": 695586,
+  "cached_input_tokens": 674048,
+  "cache_creation_tokens": 0,
+  "output_tokens": 26796,
+  "cache_hit_rate": 0.969,
+  "models": [
+    "deepseek-flash"
+  ],
+  "source": "cache-log.jsonl (deduplicated last attempt per requestId/attemptId)"
+}

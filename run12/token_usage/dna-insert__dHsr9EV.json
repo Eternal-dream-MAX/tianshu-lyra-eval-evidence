@@ -1,0 +1,17 @@
+{
+  "trial": "dna-insert__dHsr9EV",
+  "model": "deepseek-flash",
+  "model_version": "DeepSeek-V4.1-Flash-1214",
+  "requests": 26,
+  "side_path_requests": 3,
+  "aborted_requests": 0,
+  "input_tokens": 1268194,
+  "cached_input_tokens": 1244672,
+  "cache_creation_tokens": 0,
+  "output_tokens": 46906,
+  "cache_hit_rate": 0.9815,
+  "models": [
+    "deepseek-flash"
+  ],
+  "source": "cache-log.jsonl (deduplicated last attempt per requestId/attemptId)"
+}

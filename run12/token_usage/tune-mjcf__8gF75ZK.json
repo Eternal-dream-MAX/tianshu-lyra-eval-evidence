@@ -1,0 +1,17 @@
+{
+  "trial": "tune-mjcf__8gF75ZK",
+  "model": "deepseek-flash",
+  "model_version": "DeepSeek-V4.1-Flash-1214",
+  "requests": 60,
+  "side_path_requests": 3,
+  "aborted_requests": 0,
+  "input_tokens": 4985316,
+  "cached_input_tokens": 4930813,
+  "cache_creation_tokens": 0,
+  "output_tokens": 88852,
+  "cache_hit_rate": 0.9891,
+  "models": [
+    "deepseek-flash"
+  ],
+  "source": "cache-log.jsonl (deduplicated last attempt per requestId/attemptId)"
+}

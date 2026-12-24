@@ -1,0 +1,227 @@
+[
+  {
+    "task": "caffe-cifar-10",
+    "attempts": 4,
+    "reward_passed": 4,
+    "reward_failed": 0,
+    "pass_rate": 1.0,
+    "trial_errors": 0,
+    "avg_duration_seconds": 1219.4
+  },
+  {
+    "task": "chess-best-move",
+    "attempts": 4,
+    "reward_passed": 3,
+    "reward_failed": 1,
+    "pass_rate": 0.75,
+    "trial_errors": 0,
+    "avg_duration_seconds": 493.8
+  },
+  {
+    "task": "code-from-image",
+    "attempts": 4,
+    "reward_passed": 4,
+    "reward_failed": 0,
+    "pass_rate": 1.0,
+    "trial_errors": 0,
+    "avg_duration_seconds": 328.4
+  },
+  {
+    "task": "constraints-scheduling",
+    "attempts": 4,
+    "reward_passed": 4,
+    "reward_failed": 0,
+    "pass_rate": 1.0,
+    "trial_errors": 0,
+    "avg_duration_seconds": 333.2
+  },
+  {
+    "task": "dna-insert",
+    "attempts": 4,
+    "reward_passed": 4,
+    "reward_failed": 0,
+    "pass_rate": 1.0,
+    "trial_errors": 0,
+    "avg_duration_seconds": 555.3
+  },
+  {
+    "task": "fix-code-vulnerability",
+    "attempts": 4,
+    "reward_passed": 4,
+    "reward_failed": 0,
+    "pass_rate": 1.0,
+    "trial_errors": 0,
+    "avg_duration_seconds": 330.4
+  },
+  {
+    "task": "fix-git",
+    "attempts": 4,
+    "reward_passed": 4,
+    "reward_failed": 0,
+    "pass_rate": 1.0,
+    "trial_errors": 0,
+    "avg_duration_seconds": 356.4
+  },
+  {
+    "task": "hf-model-inference",
+    "attempts": 4,
+    "reward_passed": 4,
+    "reward_failed": 0,
+    "pass_rate": 1.0,
+    "trial_errors": 0,
+    "avg_duration_seconds": 458.8
+  },
+  {
+    "task": "kv-store-grpc",
+    "attempts": 4,
+    "reward_passed": 4,
+    "reward_failed": 0,
+    "pass_rate": 1.0,
+    "trial_errors": 0,
+    "avg_duration_seconds": 353.1
+  },
+  {
+    "task": "large-scale-text-editing",
+    "attempts": 4,
+    "reward_passed": 4,
+    "reward_failed": 0,
+    "pass_rate": 1.0,
+    "trial_errors": 0,
+    "avg_duration_seconds": 995.2
+  },
+  {
+    "task": "log-summary-date-ranges",
+    "attempts": 4,
+    "reward_passed": 4,
+    "reward_failed": 0,
+    "pass_rate": 1.0,
+    "trial_errors": 0,
+    "avg_duration_seconds": 314.9
+  },
+  {
+    "task": "model-extraction-relu-logits",
+    "attempts": 4,
+    "reward_passed": 4,
+    "reward_failed": 0,
+    "pass_rate": 1.0,
+    "trial_errors": 2,
+    "avg_duration_seconds": 1273.6
+  },
+  {
+    "task": "nginx-request-logging",
+    "attempts": 4,
+    "reward_passed": 4,
+    "reward_failed": 0,
+    "pass_rate": 1.0,
+    "trial_errors": 0,
+    "avg_duration_seconds": 336.9
+  },
+  {
+    "task": "polyglot-c-py",
+    "attempts": 4,
+    "reward_passed": 4,
+    "reward_failed": 0,
+    "pass_rate": 1.0,
+    "trial_errors": 0,
+    "avg_duration_seconds": 499.4
+  },
+  {
+    "task": "portfolio-optimization",
+    "attempts": 4,
+    "reward_passed": 4,
+    "reward_failed": 0,
+    "pass_rate": 1.0,
+    "trial_errors": 0,
+    "avg_duration_seconds": 637.0
+  },
+  {
+    "task": "prove-plus-comm",
+    "attempts": 4,
+    "reward_passed": 4,
+    "reward_failed": 0,
+    "pass_rate": 1.0,
+    "trial_errors": 0,
+    "avg_duration_seconds": 452.9
+  },
+  {
+    "task": "pypi-server",
+    "attempts": 4,
+    "reward_passed": 4,
+    "reward_failed": 0,
+    "pass_rate": 1.0,
+    "trial_errors": 0,
+    "avg_duration_seconds": 384.6
+  },
+  {
+    "task": "pytorch-model-cli",
+    "attempts": 4,
+    "reward_passed": 4,
+    "reward_failed": 0,
+    "pass_rate": 1.0,
+    "trial_errors": 0,
+    "avg_duration_seconds": 527.1
+  },
+  {
+    "task": "rstan-to-pystan",
+    "attempts": 4,
+    "reward_passed": 4,
+    "reward_failed": 0,
+    "pass_rate": 1.0,
+    "trial_errors": 0,
+    "avg_duration_seconds": 1417.0
+  },
+  {
+    "task": "sparql-university",
+    "attempts": 4,
+    "reward_passed": 4,
+    "reward_failed": 0,
+    "pass_rate": 1.0,
+    "trial_errors": 0,
+    "avg_duration_seconds": 401.4
+  },
+  {
+    "task": "sqlite-db-truncate",
+    "attempts": 4,
+    "reward_passed": 4,
+    "reward_failed": 0,
+    "pass_rate": 1.0,
+    "trial_errors": 0,
+    "avg_duration_seconds": 347.3
+  },
+  {
+    "task": "sqlite-with-gcov",
+    "attempts": 4,
+    "reward_passed": 4,
+    "reward_failed": 0,
+    "pass_rate": 1.0,
+    "trial_errors": 0,
+    "avg_duration_seconds": 531.3
+  },
+  {
+    "task": "tune-mjcf",
+    "attempts": 4,
+    "reward_passed": 4,
+    "reward_failed": 0,
+    "pass_rate": 1.0,
+    "trial_errors": 1,
+    "avg_duration_seconds": 1031.3
+  },
+  {
+    "task": "video-processing",
+    "attempts": 4,
+    "reward_passed": 4,
+    "reward_failed": 0,
+    "pass_rate": 1.0,
+    "trial_errors": 0,
+    "avg_duration_seconds": 1352.9
+  },
+  {
+    "task": "vulnerable-secret",
+    "attempts": 4,
+    "reward_passed": 4,
+    "reward_failed": 0,
+    "pass_rate": 1.0,
+    "trial_errors": 0,
+    "avg_duration_seconds": 316.0
+  }
+]

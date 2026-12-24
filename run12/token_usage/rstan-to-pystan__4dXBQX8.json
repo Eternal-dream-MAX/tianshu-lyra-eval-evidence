@@ -1,0 +1,17 @@
+{
+  "trial": "rstan-to-pystan__4dXBQX8",
+  "model": "deepseek-flash",
+  "model_version": "DeepSeek-V4.1-Flash-1214",
+  "requests": 89,
+  "side_path_requests": 3,
+  "aborted_requests": 0,
+  "input_tokens": 6676298,
+  "cached_input_tokens": 6610944,
+  "cache_creation_tokens": 0,
+  "output_tokens": 80690,
+  "cache_hit_rate": 0.9902,
+  "models": [
+    "deepseek-flash"
+  ],
+  "source": "cache-log.jsonl (deduplicated last attempt per requestId/attemptId)"
+}
