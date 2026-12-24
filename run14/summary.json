@@ -1,0 +1,71 @@
+{
+  "harness": {
+    "name": "Tianshu-Lyra",
+    "version": "1.0.0-eval-tianqin"
+  },
+  "model": {
+    "name": "DeepSeek-V4.1-Flash-1214",
+    "runta_alias": "deepseek-flash",
+    "reasoning_effort": "max",
+    "max_output_tokens": 131072
+  },
+  "dataset": {
+    "name": "frontier-harness-eval/frontier-harness-eval-lite",
+    "version": "v1.0.0",
+    "tasks": 25
+  },
+  "protocol": {
+    "attempts_per_task": 4,
+    "total_trials": 100,
+    "concurrency": 4,
+    "completed_trials": 100,
+    "trial_errors": 2
+  },
+  "result": {
+    "reward_passed": 99,
+    "reward_failed": 1,
+    "pass_rate": 0.99,
+    "mean_reward": 0.99,
+    "trial_errors": 2
+  },
+  "timing": {
+    "started_at": "2026-12-24T18:33:56.083102+00:00",
+    "finished_at": "2026-12-24T22:55:03.507839+00:00",
+    "elapsed_hours": 4.35
+  },
+  "error_summary": [
+    {
+      "task": "rstan-to-pystan",
+      "trial": "rstan-to-pystan__qS8Jpd2",
+      "error_type": "AgentTimeoutError",
+      "reward": 1.0
+    },
+    {
+      "task": "rstan-to-pystan",
+      "trial": "rstan-to-pystan__rZZ43W7",
+      "error_type": "AgentTimeoutError",
+      "reward": 1.0
+    }
+  ],
+  "tool_actions": {
+    "available_trials": 100,
+    "missing_trials": [],
+    "note": "Each of the 100 tool_actions/<trial>.jsonl preserves all tool_use actions and tool_result outputs in order, and token_usage/<trial>.json has per-trial token counts. Prompts/system messages/model thinking/private details are removed."
+  },
+  "public_dashboard": "https://8082-03be1ddf-82a4-4172-96da-43101b6ff096.runta.dev/jobs/f4011727-59da-4d0f-b849-83ab3ca132ec",
+  "submission_issue": "https://github.com/frontier-harness-eval/arena/issues/112",
+  "notes": [
+    "Public result data only. Prompts, system messages, model thinking, raw session state, credentials and internal paths are excluded.",
+    "All 100 trials include sanitized tool actions/outputs and token usage (100/100)."
+  ],
+  "tokens": {
+    "trials_with_tokens": 100,
+    "missing_trials": [],
+    "input_tokens": 105326272,
+    "cached_input_tokens": 102966388,
+    "cache_creation_tokens": 0,
+    "output_tokens": 2932692,
+    "requests": 2511,
+    "note": "Per-trial token counts are in token_usage/<trial>.json and directly in each public agent_output.zip as token_usage.json. All 100 trials have token usage."
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "trial": "caffe-cifar-10__hnuCiRo",
+  "model": "deepseek-flash",
+  "model_version": "DeepSeek-V4.1-Flash-1214",
+  "requests": 47,
+  "side_path_requests": 3,
+  "aborted_requests": 0,
+  "input_tokens": 2391228,
+  "cached_input_tokens": 2341760,
+  "cache_creation_tokens": 0,
+  "output_tokens": 40947,
+  "cache_hit_rate": 0.9793,
+  "models": [
+    "deepseek-flash"
+  ],
+  "source": "cache-log.jsonl (deduplicated last attempt per requestId/attemptId)"
+}

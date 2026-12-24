@@ -1,0 +1,17 @@
+{
+  "trial": "video-processing__WVbbThu",
+  "model": "deepseek-flash",
+  "model_version": "DeepSeek-V4.1-Flash-1214",
+  "requests": 51,
+  "side_path_requests": 2,
+  "aborted_requests": 0,
+  "input_tokens": 3114483,
+  "cached_input_tokens": 3049856,
+  "cache_creation_tokens": 0,
+  "output_tokens": 63447,
+  "cache_hit_rate": 0.9792,
+  "models": [
+    "deepseek-flash"
+  ],
+  "source": "cache-log.jsonl (deduplicated last attempt per requestId/attemptId)"
+}

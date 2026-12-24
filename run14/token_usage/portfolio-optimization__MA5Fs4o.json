@@ -1,0 +1,17 @@
+{
+  "trial": "portfolio-optimization__MA5Fs4o",
+  "model": "deepseek-flash",
+  "model_version": "DeepSeek-V4.1-Flash-1214",
+  "requests": 17,
+  "side_path_requests": 3,
+  "aborted_requests": 0,
+  "input_tokens": 605934,
+  "cached_input_tokens": 587904,
+  "cache_creation_tokens": 0,
+  "output_tokens": 30027,
+  "cache_hit_rate": 0.9702,
+  "models": [
+    "deepseek-flash"
+  ],
+  "source": "cache-log.jsonl (deduplicated last attempt per requestId/attemptId)"
+}

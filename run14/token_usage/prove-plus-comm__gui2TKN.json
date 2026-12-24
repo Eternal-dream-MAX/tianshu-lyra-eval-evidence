@@ -1,0 +1,17 @@
+{
+  "trial": "prove-plus-comm__gui2TKN",
+  "model": "deepseek-flash",
+  "model_version": "DeepSeek-V4.1-Flash-1214",
+  "requests": 9,
+  "side_path_requests": 2,
+  "aborted_requests": 0,
+  "input_tokens": 115903,
+  "cached_input_tokens": 110336,
+  "cache_creation_tokens": 0,
+  "output_tokens": 3777,
+  "cache_hit_rate": 0.952,
+  "models": [
+    "deepseek-flash"
+  ],
+  "source": "cache-log.jsonl (deduplicated last attempt per requestId/attemptId)"
+}

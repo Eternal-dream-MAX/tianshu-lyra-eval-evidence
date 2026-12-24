@@ -1,0 +1,17 @@
+{
+  "trial": "large-scale-text-editing__yVURnBi",
+  "model": "deepseek-flash",
+  "model_version": "DeepSeek-V4.1-Flash-1214",
+  "requests": 38,
+  "side_path_requests": 3,
+  "aborted_requests": 0,
+  "input_tokens": 1828508,
+  "cached_input_tokens": 1811712,
+  "cache_creation_tokens": 0,
+  "output_tokens": 63204,
+  "cache_hit_rate": 0.9908,
+  "models": [
+    "deepseek-flash"
+  ],
+  "source": "cache-log.jsonl (deduplicated last attempt per requestId/attemptId)"
+}

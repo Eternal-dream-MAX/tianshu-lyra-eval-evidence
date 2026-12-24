@@ -1,0 +1,17 @@
+{
+  "trial": "code-from-image__5d73ipr",
+  "model": "deepseek-flash",
+  "model_version": "DeepSeek-V4.1-Flash-1214",
+  "requests": 7,
+  "side_path_requests": 3,
+  "aborted_requests": 0,
+  "input_tokens": 115657,
+  "cached_input_tokens": 108416,
+  "cache_creation_tokens": 0,
+  "output_tokens": 4082,
+  "cache_hit_rate": 0.9374,
+  "models": [
+    "deepseek-flash"
+  ],
+  "source": "cache-log.jsonl (deduplicated last attempt per requestId/attemptId)"
+}
